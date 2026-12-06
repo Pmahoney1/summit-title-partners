@@ -169,3 +169,6 @@
   .steps { grid-template-columns: 1fr; }
   .lead-form--compact .form-row { grid-template-columns: 1fr; }
 }
+
+.related__more { margin-top: var(--space-6); color: var(--color-text-muted); }
+.related__more a { color: var(--color-primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
