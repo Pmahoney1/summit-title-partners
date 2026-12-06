@@ -182,3 +182,7 @@
   .timeline { padding-left: var(--space-6); }
   .timeline__step::before { left: calc(-1 * var(--space-6) - 8px); }
 }
+
+/* One-line link under Related situations */
+.related__more { margin-top: var(--space-6); color: var(--color-text-muted); }
+.related__more a { color: var(--color-primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
