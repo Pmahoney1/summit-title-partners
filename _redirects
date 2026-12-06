@@ -1,0 +1,2 @@
+# Keep repo tooling out of the public site (Pages serves the repo root as-is).
+/scripts/* /404 302
