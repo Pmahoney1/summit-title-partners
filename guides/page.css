@@ -111,7 +111,7 @@
 @media (max-width: 960px) { .pillar__grid { grid-template-areas: "intro" "body"; } }
 
 /* Guide cards, newest first */
-.guide-cards { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-5); max-width: 860px; }
+.guide-cards { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-5); max-width: 860px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
 .guide-card {
   position: relative;
   background: color-mix(in oklab, var(--color-surface), transparent 20%);
