@@ -20,8 +20,10 @@
 - [Alameda County](https://www.summittitlepartners.com/california/alameda-county/)
 - [Contra Costa County](https://www.summittitlepartners.com/california/contra-costa-county/)
 - [Fresno County](https://www.summittitlepartners.com/california/fresno-county/)
+- [Los Angeles County](https://www.summittitlepartners.com/california/los-angeles-county/)
 - [Placer County](https://www.summittitlepartners.com/california/placer-county/)
 - [Sacramento County](https://www.summittitlepartners.com/california/sacramento-county/)
+- [San Diego County](https://www.summittitlepartners.com/california/san-diego-county/)
 - [San Francisco](https://www.summittitlepartners.com/california/san-francisco-county/)
 - [San Joaquin County](https://www.summittitlepartners.com/california/san-joaquin-county/)
 - [San Mateo County](https://www.summittitlepartners.com/california/san-mateo-county/)
@@ -37,6 +39,9 @@
 - [Which liens get paid when you sell a California house?](https://www.summittitlepartners.com/guides/which-liens-get-paid-when-you-sell-california/): property taxes first, then most liens in the order they were recorded. How payoffs work at closing and what to do if the liens add up to more than the sale price.
 - [How to transfer an inherited house into your name in California](https://www.summittitlepartners.com/guides/transfer-inherited-house-into-your-name-california/): it depends on how the owner held title: a living trust, joint tenancy, a transfer on death deed, a spouse, or the owner's name alone (primary residence petition or probate).
 - [What happens at a California tax sale, and how to stop it](https://www.summittitlepartners.com/guides/california-tax-sale-how-to-stop-it/): after five years in tax default a county can auction a home. How to redeem, sell, or refinance before the sale, and what happens to the equity.
+- [No will in California: who inherits the house?](https://www.summittitlepartners.com/guides/no-will-california-who-inherits-the-house/): without a will, state law decides: spouse, then children, parents, and siblings. How the shares work and who is left out.
+- [Missing or unknown heirs](https://www.summittitlepartners.com/guides/missing-heirs-california-inherited-house/): how families find an heir who has to sign, and how probate lets a sale go forward when one cannot be found.
+- [When heirs can't agree on an inherited house](https://www.summittitlepartners.com/guides/heirs-cant-agree-inherited-house-california/): buyout, sale, mediation, and partition under California's Partition of Real Property Act.
 
 ## Contact
 
